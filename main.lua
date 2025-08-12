@@ -1,0 +1,11 @@
+local Spawner = loadstring(game:HttpGet("https://gitlab.com/darkiedarkie/dark/-/raw/main/Spawner.lua"))()
+Spawner.GetPets() -- Returns a table of supported pets
+Spawner.GetSeeds() -- Returns a table of supported seeds 
+Spawner.GetEggs() -- Returns a table of supported eggs
+Spawner.SpawnPet("Raccoon", 1, 2) -- Spawns a Raccoon with 1 KG and 2 Age
+Spawner.SpawnSeed("Candy Blossom") -- Spawns Candy Blossom
+Spawner.SpawnEgg("Night Egg") -- Spawns Night Egg
+Spawner.Spin("Sunflower") -- Spins Sunflower
+Spawner.Load() -- Loads the Default UI
+
+https://pastefy.app/R3jjfDK9/raw
